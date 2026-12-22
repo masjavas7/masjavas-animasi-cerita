@@ -1,0 +1,11 @@
+# Hasil render besar — jangan masuk repo
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+frames/
+render/
+output/
+*.ass
