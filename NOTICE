@@ -1,0 +1,52 @@
+# NOTICE — atribusi pihak ketiga
+
+## skill/yt-*/ (11 skill)
+
+Folder `skill/yt-audit/`, `skill/yt-chapters/`, `skill/yt-comment/`,
+`skill/yt-edit/`, `skill/yt-package/`, `skill/yt-plan/`,
+`skill/yt-retention/`, `skill/yt-script/`, `skill/yt-seo/`,
+`skill/yt-shorts/`, dan `skill/yt-viral/` berasal dari proyek
+**youtube-agent-skill** oleh Jake Schincariol
+(https://github.com/Jakeschincariol/youtube-agent-skill), commit
+`a2feb21`, disalin utuh apa adanya. Proyek tersebut berlisensi MIT
+dengan teks lisensi berikut:
+
+---
+
+MIT License
+
+Copyright (c) 2026 Jake Schincariol
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Metode kit Version 6 garrett-signal-short
+
+Metode awal pipeline `masjavas-signal-short` diadopsi dari kit
+Version 6 `garrett-signal-short` ("The yellow light", Garrett Morgan;
+"Episode 8 - Claude + Gemini Free version"), lalu dibangun ulang jadi
+pipeline mandiri di mesin sendiri: tanpa Claude.ai, tanpa Gemini,
+tanpa CDN, tanpa layanan voice eksternal. Kode scene, naskah, dan
+render contoh di repo ini adalah buatan sendiri.
+
+## Lisensi repo ini
+
+Di luar folder `skill/yt-*/` di atas, isi repo ini berlisensi MIT
+atas nama MasJavas; lihat `LICENSE`.
